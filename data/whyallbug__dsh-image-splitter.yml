@@ -1,0 +1,6 @@
+url: https://github.com/whyallbug/dsh-image-splitter
+name: whyallbug/dsh-image-splitter
+category: ui
+description:
+  en: Splits an oversized pasted or dropped image into 2048px tiles the attachment pipeline accepts, so a long screenshot over 10000px can be sent instead of being rejected.
+  zh: 把超限的粘贴/拖入图片自动切成 2048px 合规切片，让超过 10000px 的长截图也能正常发出去。
